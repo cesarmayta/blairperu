@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Producto - Y3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html">
+                    <img src="logo.png" alt="Y3 Logo" class="logo">
+                    <div class="brand-text">
+                        <h1>BLAIR</h1>
+                        <p>Moda que siempre va contigo</p>
+                    </div>
+                </a>
+            </div>
+            <nav class="social-nav">
+                <a href="https://wa.me/51" target="_blank" title="WhatsApp" class="social-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" title="Facebook" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" title="Instagram" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://tiktok.com" target="_blank" title="TikTok" class="social-icon">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="breadcrumb">
+            <a href="index.html">Catálogo</a> / <span id="breadcrumb-name">Producto</span>
+        </div>
+
+        <section class="product-detail">
+            <div class="product-detail-image">
+                <img id="detail-image" src="/placeholder.svg" alt="Producto">
+            </div>
+
+            <div class="product-detail-info">
+                <h1 id="detail-name"></h1>
+                <p class="detail-category" id="detail-category"></p>
+                
+                <div class="detail-price">
+                    <span class="price" id="detail-price"></span>
+                </div>
+
+                <div class="detail-description">
+                    <h3>Descripción</h3>
+                    <p id="detail-description"></p>
+                </div>
+
+                <div class="detail-specs">
+                    <h3>Especificaciones</h3>
+                    <ul id="detail-specs"></ul>
+                </div>
+
+                <div class="detail-options">
+                    <div class="option-group">
+                        <label for="talla">Talla:</label>
+                        <select id="talla">
+                            <option value="XS">XS</option>
+                            <option value="S">S</option>
+                            <option value="M" selected>M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label for="cantidad">Cantidad:</label>
+                        <input type="number" id="cantidad" min="1" max="10" value="1">
+                    </div>
+                </div>
+
+                <button class="btn-order" onclick="realizarPedido()">Realizar Pedido</button>
+                <a href="index.html" class="btn-back">Volver al Catálogo</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Ubicación</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Cercado de Lima, Perú</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-phone"></i> +51 999 999 999</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="footer-social">
+                    <a href="https://wa.me/51" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Y3 Premium Shirts. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y3 - Catálogo de Camisas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="logo.png" alt="Y3 Logo" class="logo">
+                <div class="brand-text">
+                    <h1>BLAIR</h1>
+                    <p>Moda que siempre va contigo</p>
+                </div>
+            </div>
+            <nav class="social-nav">
+                <a href="https://wa.me/51" target="_blank" title="WhatsApp" class="social-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" title="Facebook" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" title="Instagram" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://tiktok.com" target="_blank" title="TikTok" class="social-icon">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="hero">
+            <h2>Nuestro Catálogo</h2>
+            <p>Descubre nuestra colección de camisas premium</p>
+        </section>
+
+        <!-- Filtros de Categoría -->
+        <section class="filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="casual">Casual</button>
+            <button class="filter-btn" data-filter="formal">Formal</button>
+            <button class="filter-btn" data-filter="estampado">Estampado</button>
+        </section>
+
+        <!-- Productos -->
+        <section class="products-grid">
+            <div class="product-card" data-category="formal">
+                <div class="product-image">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/foto_camisa1-Xjxh8wlvJTIrYVKt2JyMgYC2rkY0vb.png" alt="Camisa Amarilla">
+                </div>
+                <div class="product-info">
+                    <h3>Camisa Amarilla Clásica</h3>
+                    <p class="category-tag">Formal</p>
+                    <p class="price">S/ 89.90</p>
+                    <button class="btn-details" onclick="verDetalles(1)">Ver Detalles</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="casual">
+                <div class="product-image">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/foto_camisa2-tvELw3PRGfOJzc57Hn2q2pVhGzXlT6.png" alt="Camisa Gris">
+                </div>
+                <div class="product-info">
+                    <h3>Camisa Gris Oscura</h3>
+                    <p class="category-tag">Casual</p>
+                    <p class="price">S/ 79.90</p>
+                    <button class="btn-details" onclick="verDetalles(2)">Ver Detalles</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="estampado">
+                <div class="product-image">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/foto_camisa3-qFwygYag6NshzAHpP1EDkynZWGaDUK.png" alt="Camisa Estampada">
+                </div>
+                <div class="product-info">
+                    <h3>Camisa Azul Estampada</h3>
+                    <p class="category-tag">Estampado</p>
+                    <p class="price">S/ 99.90</p>
+                    <button class="btn-details" onclick="verDetalles(3)">Ver Detalles</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Ubicación</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Cercado de Lima, Perú</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-phone"></i> +51 999 999 999</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="footer-social">
+                    <a href="https://wa.me/51" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Y3 Premium Shirts. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
